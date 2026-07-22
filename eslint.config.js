@@ -1,0 +1,1 @@
+export default [{files:["src/**/*.js"],languageOptions:{ecmaVersion:"latest",sourceType:"module",globals:{crypto:"readonly",document:"readonly",localStorage:"readonly",window:"readonly"}},rules:{"no-undef":"error","no-unreachable":"error","no-unused-vars":"error"}}];
